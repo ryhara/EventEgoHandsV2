@@ -542,7 +542,7 @@ def parse_args():
     parser.add_argument("--config", default=None)
     parser.add_argument("--checkpoint", default=None)
     parser.add_argument("--yolo", default=None)
-    parser.add_argument("--conf", type=float, default=0.5, help="YOLO confidence threshold")
+    parser.add_argument("--conf", type=float, default=0.7, help="YOLO confidence threshold")
     parser.add_argument("--iou", type=float, default=0.45, help="YOLO NMS IoU threshold")
     parser.add_argument("--window-ms", type=float, default=1000.0 / 30.0, help="LNES window (training: 33.3ms)")
     parser.add_argument("--device", default="cuda:0")

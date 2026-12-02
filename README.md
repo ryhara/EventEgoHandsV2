@@ -185,12 +185,10 @@ options (live viewer, browser, `.rrd` file). See
 Run EventEgoHandsV2 live on a DAVIS346 event camera (or replay an EEH-R sequence):
 
 ```bash
-python src/demo/realtime.py
-python src/demo/realtime.py --replay /path/to/EEH-R/data/P06_00
+sudo .venv/bin/python src/demo/realtime.py
 ```
 
-Checkpoints, camera permission and all options are described in
-[src/demo/README.md](src/demo/README.md).
+Options are listed in [src/demo/README.md](src/demo/README.md).
 
 ## Citation
 
