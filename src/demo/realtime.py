@@ -562,7 +562,7 @@ def parse_args():
     parser.add_argument("--jump-m", type=float, default=0.15, help="Reset smoothing when a hand jumps farther than this")
     parser.add_argument("--scale", type=int, default=2,
                         help="Render upscale factor of the input crop (higher = sharper but slower drawing)")
-    parser.add_argument("--zoom", type=float, default=1.5,
+    parser.add_argument("--zoom", type=float, default=1.0,
                         help="Window magnification of the rendered view (change at run time with + / -)")
     parser.add_argument("--replay", default="", help="EEH-R sequence directory to replay instead of the camera")
     parser.add_argument("--replay-start", type=int, default=0, help="First event chunk of the replay")

@@ -33,7 +33,7 @@ Keys: `q` / `ESC` quit, `+` / `-` resize the window, `m` masks, `b` boxes,
 | `--hold-ms` | `100` | Keep a hand this long after its detection drops, `0` = off |
 | `--calibration` | EEH-R | OpenCV calibration xml of the camera |
 | `--cam-offset` | fitted | Head-frame to camera translation in meters |
-| `--scale` / `--zoom` | `2` / `1.5` | Render resolution / window magnification |
+| `--scale` / `--zoom` | `2` / `1.0` | Render resolution / window magnification |
 | `--serial` | first found | Camera serial number |
 | `--half` | off | Run the hand network in fp16 |
 | `--no-display`, `--max-frames` | | Headless runs |
