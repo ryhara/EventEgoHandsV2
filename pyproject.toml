@@ -30,6 +30,7 @@ dependencies = [
     "blosc2>=3.12.2",
     "timm>=1.0.24",
     "vrs>=1.2.2",
+    "dv-processing>=2.1.1",
 ]
 readme = "README.md"
 requires-python = ">= 3.10"

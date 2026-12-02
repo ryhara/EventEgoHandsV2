@@ -180,6 +180,18 @@ Dataset viewers and the prediction-vs-ground-truth viewers share the same output
 options (live viewer, browser, `.rrd` file). See
 [src/viewer/README.md](src/viewer/README.md).
 
+### Real-time demo
+
+Run EventEgoHandsV2 live on a DAVIS346 event camera (or replay an EEH-R sequence):
+
+```bash
+python src/demo/realtime.py
+python src/demo/realtime.py --replay /path/to/EEH-R/data/P06_00
+```
+
+Checkpoints, camera permission and all options are described in
+[src/demo/README.md](src/demo/README.md).
+
 ## Citation
 
 ### IEEE Access 2026
